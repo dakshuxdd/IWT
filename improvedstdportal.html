@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal | Chitkara University</title>
+    <link rel="icon" type="image/png" href="https://images.yourstory.com/cs/images/companies/image62-1752487790639.png?fm=auto&ar=1:1&mode=fill&fill=solid&fill-color=fff&format=auto&w=1920&q=85">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #222;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #8b0000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        header img {
+            width: 150px;
+            background-color: white;
+        }
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+        a:focus, button:focus, input:focus, textarea:focus {
+            outline: 3px solid #ffbf47;
+            outline-offset: 3px;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .skip-link {
+            position: absolute;
+            left: -10000px;
+            background: white;
+            padding: 10px;
+        }
+        .skip-link:focus {
+            left: 10px;
+            top: 10px;
+            z-index: 10;
+        }
+        main {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        input, textarea {
+            padding: 10px;
+            margin: 8px 0;
+            width: 90%;
+            max-width: 350px;
+        }
+        button {
+            background-color: #8b0000;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #600000;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            border: 1px solid #999;
+        }
+        .message {
+            color: #176b32;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/logo.png" alt="Chitkara University logo">
+        <h1>Chitkara University</h1>
+        <h2>Student Portal</h2>
+        <p>Welcome to the Student Information Portal</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#courses">Courses</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+    <main id="main-content">
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome to the Chitkara University Student Portal. Access your academic information and share your feedback here.</p>
+            <a href="#courses">View Courses</a>
+        </section>
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p>Fields marked with * are compulsory.</p>
+            <form>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Student Name: *</label><br>
+                    <input type="text" id="name" name="name" autocomplete="name" required><br>
+                    <label for="email">Email Address: *</label><br>
+                    <input type="email" id="email" name="email" autocomplete="email" required><br>
+                    <label for="roll">Roll Number: *</label><br>
+                    <input type="text" id="roll" name="roll" required><br>
+                </fieldset>
+                <button type="submit">Submit Profile</button>
+                <button type="reset">Reset Form</button>
+            </form>
+            <p class="message" role="status" aria-live="polite">Please enter your correct student information.</p>
+        </section>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Programming in C</li>
+                <li>Web Development</li>
+                <li>Mathematics</li>
+                <li>Computer Fundamentals</li>
+            </ul>
+            <a href="#profile">Update Profile</a>
+        </section>
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+            <form>
+                <fieldset>
+                    <legend>Share Your Feedback</legend>
+                    <label for="feedback-message">Your Feedback: *</label><br>
+                    <textarea id="feedback-message" name="feedback" rows="4" required></textarea><br>
+                </fieldset>
+                <button type="submit">Send Feedback</button>
+            </form>
+            <p class="message" role="status" aria-live="polite">Your feedback is important to us.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Chitkara University | Student Portal</p>
+        <p><a href="https://www.chitkara.edu.in/" style="color:white;">Official University Website</a></p>
+    </footer>
+</body>
+</html>

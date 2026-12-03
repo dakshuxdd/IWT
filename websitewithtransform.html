@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated College Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-color: darkred;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            animation: slide 2s ease;
+        }
+        @keyframes slide {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 8px 15px gray;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .card img:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+        button {
+            background-color: darkred;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        button:hover {
+            background-color: darkblue;
+            transform: scale(1.1);
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @keyframes colorChange {
+            0% {
+                color: darkred;
+            }
+            50% {
+                color: darkblue;
+            }
+            100% {
+                color: darkred;
+            }
+        }
+        .animated-text {
+            animation: colorChange 3s infinite;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Welcome to Our College Website</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+    </nav>
+    <main id="home">
+        <h2 class="animated-text">Explore Our Courses</h2>
+        <div class="container" id="courses">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500" alt="Student working on a computer">
+                <h2>Computer Science</h2>
+                <p>Learn programming and modern technology.</p>
+                <button>Learn More</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=500" alt="Students working together">
+                <h2>Business Studies</h2>
+                <p>Develop business and management skills.</p>
+                <button>Learn More</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500" alt="Engineering student working with technology">
+                <h2>Engineering</h2>
+                <p>Explore engineering and innovation.</p>
+                <button>Learn More</button>
+            </div>
+        </div>
+        <section id="about">
+            <h2>About Our University</h2>
+            <p>Chitkara University focuses on education, innovation and student development.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Chitkara University</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Cards</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            width: 250px;
+            height: 280px;
+            background-color: white;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+        .card h2 {
+            color: darkred;
+        }
+        .card p {
+            color: #444;
+        }
+        .card button {
+            background-color: darkblue;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Services</h1>
+    <div class="container">
+        <div class="card">
+            <h2>Web Design</h2>
+            <p>We create attractive and user-friendly websites.</p>
+            <button>Learn More</button>
+        </div>
+        <div class="card">
+            <h2>Web Development</h2>
+            <p>We develop responsive and modern websites.</p>
+            <button>Learn More</button>
+        </div>
+        <div class="card">
+            <h2>Graphic Design</h2>
+            <p>We design creative graphics and logos.</p>
+            <button>Learn More</button>
+        </div>
+    </div>
+</body>
+</html>
