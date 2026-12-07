@@ -1,0 +1,4 @@
+Practical 15: Responsive News Portal with Media Queries
+
+Details:
+The news page contains a header, navigation links, three topical news sections, and a footer. Its layout uses viewport-height and viewport-width units, rem-based spacing and typography, a centered maximum-width main area, and wrapping Flexbox cards. Media queries at tablet and phone widths stack the navigation and news cards, adjust the main width and margins, and reduce heading and card sizing.

@@ -1,0 +1,4 @@
+Practical 11: CSS Styling and Selectors Demonstration
+
+Details:
+The university page combines three CSS methods: inline styles on the main heading, an internal style block for page and content rules, and the linked external selectors.css file. Together they demonstrate selector-based styling, colors, font choices, sizes, spacing, and text alignment. Keep selectors.css in the same folder as practical11.html so the external stylesheet link resolves.

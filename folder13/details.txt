@@ -1,0 +1,4 @@
+Practical 13: Product and Service Card Layout with the CSS Box Model
+
+Details:
+The page arranges service cards in a centered, wrapping Flexbox container. Each card has a defined width and height, background, border, padding, margin, and centered text; the global box-sizing rule uses border-box sizing. Card headings, descriptions, and buttons receive additional styling to show how box-model dimensions and visual properties shape a reusable card layout.

@@ -1,0 +1,4 @@
+Practical 8: Course Webpage with Meta Tags and Basic SEO
+
+Details:
+The BE-CSE page includes a descriptive browser title, character encoding, viewport configuration, description, keywords, author metadata, and a favicon. Semantic header, navigation, main, sections, article, aside, and footer elements organize the course overview, subjects, careers, course facts, and contact information. Internal links take visitors to key sections.

@@ -1,0 +1,4 @@
+Practical 4: Course Information Using Lists and Tables
+
+Details:
+This BE-CSE information page uses in-page navigation to connect readers to About, Skills, Course Details, and Career Opportunities. It includes an ordered list of course objectives, nested unordered lists of technical and professional skills, and a bordered table of degree, duration, semesters, and university details. It also lists career paths and links to the university website.

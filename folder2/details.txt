@@ -1,0 +1,4 @@
+Practical 2: Personal Profile Webpage
+
+Details:
+This page introduces the student with a main heading and separate sections for personal information, education, skills, interests, career goals, and contact details. It demonstrates paragraphs, bold and strong text, italic text, horizontal rules, line breaks, and two types of hyperlinks: an email link using mailto and a link to the university website.

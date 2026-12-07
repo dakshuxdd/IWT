@@ -1,0 +1,4 @@
+Practical 6: Student Registration Form Using HTML5 Controls
+
+Details:
+The form collects a student’s name, email, password, gender, hobbies, selected course, and address. It demonstrates text and password inputs, grouped radio buttons, checkboxes, a dropdown menu, a multi-line textarea, and submit and reset buttons. Required fields are marked so the browser checks that basic information has been entered.

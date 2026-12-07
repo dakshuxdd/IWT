@@ -1,0 +1,4 @@
+Practical 9: College Student Portal Interface
+
+Details:
+This portal uses a university header, navigation links, and organized content sections for portal information and student services. The page includes buttons and a form with labeled fields and controls, plus feedback content for portal interactions. Embedded CSS sets the page typography, colors, spacing, navigation appearance, and consistent section styling.

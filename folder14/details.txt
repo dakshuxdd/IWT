@@ -1,0 +1,4 @@
+Practical 14: Responsive Food Menu Using CSS Flexbox
+
+Details:
+The menu presents food items as cards with names, descriptions, prices, and order buttons. Flexbox controls row direction, centering, alignment, wrapping, and gaps between items. Flexible basis and maximum widths let cards share available space on larger screens and move onto additional rows when the viewport narrows. Card colors, borders, padding, and rounded corners complete the layout.

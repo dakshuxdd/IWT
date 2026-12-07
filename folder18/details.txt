@@ -1,0 +1,4 @@
+Practical 18: Webpage Layout Using the Bootstrap Grid and Utilities
+
+Details:
+This college page loads Bootstrap and uses its container, row, and responsive column classes to lay out three course cards. The columns span the full width on small screens, half width on medium screens, and one third on large screens. Bootstrap utility classes style the header, navigation, spacing, text, backgrounds, borders, rounded corners, and card buttons. An about section and footer complete the layout.

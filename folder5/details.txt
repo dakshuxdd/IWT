@@ -1,0 +1,4 @@
+Practical 5: College Event Page with Images, Audio, and Video
+
+Details:
+The page presents Chitkara Lit Fest information, including its theme, date, location, and event description. A navigation bar links to the event, gallery, audio, video, and social sections. The gallery uses images with descriptive alternative text and set widths. Embedded YouTube frames show performances, while external links connect to event media and the university’s social accounts. A footer identifies the event and organizer.

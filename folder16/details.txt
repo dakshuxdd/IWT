@@ -1,0 +1,4 @@
+Practical 16: College Webpage with Pseudo-Classes and Pseudo-Elements
+
+Details:
+The college page contains navigation, home, courses, and about sections, plus a button and footer. Hover and focus pseudo-classes change navigation and button appearance and provide a visible focus outline. The ::before and ::after pseudo-elements add star decorations around section headings and a thank-you message after footer text; other rules style the first list item and first letter of paragraphs.

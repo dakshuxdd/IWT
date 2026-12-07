@@ -1,0 +1,4 @@
+Practical 10: Accessible Student Portal Webpage
+
+Details:
+This enhanced portal builds on the college interface with semantic page structure and clearer content grouping. It includes descriptive alternative text for the university logo, meaningful form labels and controls, and visible keyboard-focus outlines for links, buttons, and inputs. The styling improves text readability with line spacing and contrast, and the page structure supports keyboard navigation.

@@ -1,0 +1,4 @@
+Practical 12: Student Profile with CSS Selectors and Specificity
+
+Details:
+The student profile displays a name, university, course, interests, and email contact field. Its internal stylesheet demonstrates element selectors, a class selector, an ID selector, an attribute selector for email inputs, and combined descendant selectors. Overlapping paragraph and profile rules show how selector specificity and inheritance affect the final colors and typography.

@@ -1,0 +1,4 @@
+Practical 3: Department Webpage Using Semantic HTML5
+
+Details:
+The CSE department page is divided into a header, navigation bar, content sections, articles, an aside, and a footer. Its in-page navigation links jump to Home, About, Courses, Faculty, and Contact. The sections describe the department mission and course, while the aside lists department highlights and the footer provides location and copyright information.

@@ -1,0 +1,4 @@
+Practical 19: Student Portal Interface Using Bootstrap Components
+
+Details:
+The portal combines a responsive Bootstrap navigation bar with a collapsible menu, a welcome section, course cards, a student registration form, and a footer. Bootstrap grid classes make the three course cards responsive. The form includes name, email, roll number, and course selection fields, with submit and reset buttons styled using Bootstrap. Bootstrap CSS and its JavaScript bundle are loaded from the CDN.

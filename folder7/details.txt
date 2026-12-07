@@ -1,0 +1,4 @@
+Practical 7: Student Registration Form with HTML5 Validation
+
+Details:
+This version adds browser-side constraints to the registration form. Name input has required, minimum and maximum length, and alphabetic pattern rules; email uses the email input type; password has length limits; age has minimum and maximum values; and phone requires ten digits. Course selection and address are required, with address length limits. Submit and reset controls are retained.

@@ -1,0 +1,4 @@
+Practical 17: College Website with CSS Transforms, Transitions, and Animations
+
+Details:
+The page presents courses in image cards and uses keyframe animation to bring in the header and continuously change the course heading color. Hover states transform cards by lifting and scaling them, enlarge and rotate images, and scale buttons while changing their colors. CSS transitions smooth these effects, and a flex container wraps cards across available screen width.
