@@ -1,0 +1,34 @@
+Practical 22: Website Maintenance and Quality Checks
+
+Objective
+Maintain a simple campus information webpage by refreshing its content, reviewing and correcting links, validating HTML and CSS, and checking accessibility and responsive behavior.
+
+Page features
+- A basic campus bulletin with overview, recent update, upcoming events, maintenance notes and contact information.
+- External stylesheet practical22.css keeps presentation rules separate from HTML content.
+- Main navigation and event links use in-page anchors. Each target ID is present in the document, avoiding dead internal links.
+- Semantic header, nav, main, section, article and footer elements organize the content.
+- A skip link, descriptive link names, heading structure and visible keyboard focus support accessibility.
+- Responsive grid and two CSS breakpoints reflow event cards, navigation, maintenance notes and footer for tablet and phone widths.
+- HTML and CSS only. No JavaScript, remote fonts, images or third-party resources are used.
+
+Maintenance performed
+- Updated the sample campus notice and event descriptions.
+- Used consistent internal links and checked that each fragment points to an existing section.
+- Added a skip-to-content link and visible focus styling.
+- Added responsive layout rules for widths below 760px and 520px.
+- Kept the page self-contained apart from its local stylesheet, reducing external dependencies.
+
+Validation and verification
+- W3C Nu HTML validation returned 0 messages for practical22.html.
+- W3C CSS Validation Service reported no errors for practical22.css (CSS Level 3).
+- Static link check found 13 in-page links and no missing fragment targets.
+- Confirmed that the page contains no script tags and CSS includes breakpoints at 760px and 520px.
+- Code review confirms semantic landmarks, a skip link, visible focus styling, and logical heading structure. Manual keyboard and screen-reader checks remain pending.
+- Responsive styles are present for phone and tablet widths. Visual checks at 1440px desktop, 768px tablet and 390px phone remain pending because this environment blocked opening the local HTML file in a browser. Record the visual result after checking for page-level horizontal scrolling and readable text/cards.
+
+Files
+practical22.html — webpage markup.
+practical22.css — page styles and responsive breakpoints.
+practical22.png — capture a desktop screenshot after opening the page in your browser.
+practical22_mobile.png — capture a phone-width screenshot after responsive testing. These snapshot files have not been created yet.

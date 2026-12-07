@@ -1,0 +1,20 @@
+Deploying a Tested and Optimized Static Website on GitHub Pages
+
+Objective
+Prepare a static website for publication, test its content and responsive layout, optimize its resources, create a GitHub repository, upload the website files, and publish the site with GitHub Pages.
+
+Practical details
+1. Review the website files and confirm that the home page and all required HTML, CSS, image and media resources are present.
+2. Test navigation links, page content, keyboard access and layout at phone, tablet and desktop widths. Validate the HTML and CSS and correct any errors found.
+3. Optimize the website before upload. Compress or resize images, use appropriate formats, remove unused assets and styles, and avoid unnecessary scripts or media downloads.
+4. Create a GitHub repository for the static website. Add a clear repository name and description, then upload the tested website files while preserving their folder paths.
+5. Confirm that the published entry page is named index.html in the selected Pages source directory. Check that local image, stylesheet and media links use paths that work from the deployed site.
+6. Open the repository Settings, select Pages, choose deployment from the main branch and the correct source directory, then save the configuration.
+7. Wait for the Pages deployment to finish. Open the published HTTPS address and check that the page, navigation, images and styles load correctly.
+8. Repeat the responsive and accessibility checks on the published site. If a problem is found, correct the source files, upload the update and check the new deployment.
+
+Testing and optimization record
+Record the repository name, Pages source branch and directory, published URL, deployment date, tested browsers, viewport sizes, validation results and any corrections. Do not mark deployment or browser checks as complete until the published site has been opened and verified.
+
+Result
+The static website is prepared for GitHub Pages and can be accessed through its published HTTPS URL after successful deployment.

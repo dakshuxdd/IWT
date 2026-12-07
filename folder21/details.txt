@@ -1,0 +1,39 @@
+Practical 21: Responsive College Event Webpage Testing and Optimization
+
+Objective
+Create and review a college event webpage across common browsers and screen sizes, identify compatibility and loading problems, and apply practical optimizations to images, CSS, and media.
+
+Features in the code
+- Semantic page sections for festival introduction, event cards, campus information, schedule, media, testing notes, and footer.
+- Separate base and responsive CSS files. Flexbox is used for flexible card and content layouts, with CSS Grid for schedule and breakpoint layouts.
+- Responsive breakpoints adapt the navigation, event cards, about section, schedule, media player, and footer for phone, tablet, and desktop widths.
+- Local SVG illustrations replace large external stock images. Image dimensions are declared to reduce layout shifts; the hero is prioritized while below-the-fold images use lazy loading and asynchronous decoding.
+- CSS is local and split by purpose. No remote fonts, tracking scripts, or third-party libraries are required.
+- The video and audio are local files with controls and preload="none" so they do not download until playback is requested. The video includes a local poster image.
+- Keyboard skip link, visible focus states, descriptive image alternatives, table headers, and reduced-motion support improve accessibility.
+
+Responsive test plan and result template
+Test the page at 390 x 844 (phone), 768 x 1024 (tablet), and 1440 x 900 (desktop). Check that navigation wraps without horizontal scrolling, event cards reflow, schedule columns remain readable, and media controls fit the viewport. Use browser developer tools with cache disabled to inspect requests and confirm there are no missing local CSS, image, audio, or video files. The HTML shows these results as pending until you perform the checks.
+
+Browser compatibility checks
+Open the page in current Chrome, Edge, and Safari. Check navigation links, keyboard focus, local SVG rendering, CSS grid/flex layouts, MP4 video, and MP3 audio playback. If a browser lacks a media codec, the page displays its text fallback. No browser results are claimed yet; record the outcome for each browser after testing.
+
+Common issues addressed in this version
+- Large remote image and third-party request overhead: replaced by compact local SVG artwork.
+- Images shifting the page while loading: explicit width and height attributes added.
+- Below-the-fold images competing with the hero: lazy loading and async decoding added; hero artwork is preloaded and high priority.
+- Media downloading before visitors use it: native controls use preload="none".
+- Small-screen overflow from fixed columns and navigation: flexible widths and responsive breakpoints added.
+- Missing stylesheet paths: both local stylesheets use valid relative paths.
+
+Files
+practical21.html — webpage source.
+styles/base.css and styles/responsive.css — page styling and responsive rules.
+assets/images/ — local vector artwork and video poster.
+assets/media/ — small local MP4 and MP3 test media.
+Snapshot capture
+The browser screenshot files are not included yet because this environment blocked opening the local HTML page. Open practical21.html manually in a browser, capture the desktop view at 1440 x 900 as practical21.png, and capture the phone view at 390 x 844 as practical21_mobile.png. Save both images in this folder.
+
+Snapshot files to add after capture
+practical21.png — desktop page snapshot.
+practical21_mobile.png — phone-width snapshot.

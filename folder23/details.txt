@@ -1,0 +1,44 @@
+Practical 23: Responsive Campus Innovation Week Mini Project
+
+Objective
+Build and prepare a complete responsive campus event website using semantic HTML5, CSS3 and Bootstrap. The project includes an event overview, experiences, schedule, visit information, quality checklist, optimization choices and GitHub Pages deployment instructions.
+
+Project features
+- Responsive navigation and page layouts use Bootstrap 5.3 grid, navbar, spacing, typography, buttons and card classes.
+- Custom CSS defines the campus palette, responsive refinements, visible focus, reduced-motion behavior and card presentation.
+- Semantic sections cover the event introduction, about, experiences, schedule, visitor information, quality checks and footer.
+- Four locally authored SVG illustrations are used instead of large third-party photographs. Image dimensions are declared; the hero loads with high priority and card images are lazy-loaded with asynchronous decoding.
+- Bootstrap CSS is loaded from the official CDN with integrity and crossorigin attributes. No Bootstrap JavaScript or other JavaScript is included.
+- Accessibility features include a skip link, main/navigation landmarks, headings, descriptive image alternatives, keyboard focus styling and reduced-motion support.
+
+Testing plan
+1. Validate practical23.html with the W3C Nu HTML checker and practical23.css with the W3C CSS validator.
+2. Check all in-page links and confirm each fragment target exists.
+3. Test keyboard navigation, focus visibility, heading order, image alternatives and text contrast.
+4. Check the layout at 390 x 844 (phone), 768 x 1024 (tablet) and 1440 x 900 (desktop) in current Chrome, Firefox, Edge and Safari.
+5. In the Network panel, confirm local SVGs load, Bootstrap CSS loads, no assets return errors, and the below-the-fold illustrations are deferred until needed.
+6. Repeat with cache disabled and inspect for horizontal overflow and unexpected layout shifts.
+
+Current verification status
+W3C Nu HTML validation returned 0 messages; W3C CSS validation reported no errors for CSS Level 3. Static checks found 13 valid in-page links, all local image and stylesheet paths resolve, and there are no script elements. Browser-based viewport, keyboard and Network-panel checks are pending. The project has not been deployed; record actual outcomes after testing and publishing.
+
+Performance and maintenance choices
+- Compact vector illustrations keep local image files small and crisp at different pixel densities.
+- Only the hero illustration is prioritized; other images use loading="lazy" and decoding="async".
+- No JavaScript bundle, remote font, video or audio is requested.
+- The Bootstrap CSS link uses versioned CDN delivery and Subresource Integrity so the stylesheet can be cached and checked.
+- Custom styles are in one compact practical23.css file; sections and repeated cards use reusable Bootstrap classes.
+
+GitHub Pages deployment steps
+1. Add folder23 to the IWT repository and commit the project files.
+2. In the repository, open Settings, then Pages.
+3. Under Build and deployment, choose Deploy from a branch, select main and /(root), then save.
+4. After GitHub Pages finishes publishing, open the project at https://dakshuxdd.github.io/IWT/folder23/practical23.html and verify its images and CSS load.
+5. If the project should open from the folder URL without the filename, add an index.html copy of practical23.html to folder23 and keep its relative CSS and image paths unchanged.
+
+Files
+practical23.html — complete mini-project webpage.
+practical23.css — custom CSS3 styling and responsive rules.
+assets/images/ — local SVG artwork.
+practical23.png — add a desktop snapshot after browser review.
+practical23_mobile.png — add a phone snapshot after responsive testing.

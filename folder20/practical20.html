@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="College cultural fest and browser compatibility testing demonstration">
+  <title>CHITKARA FEST 2026 | Tech & Cultural Carnival</title>
+
+  <!-- INTENTIONAL TEST ISSUE: this stylesheet does not exist. It creates a 404 in Network. -->
+  <link rel="stylesheet" href="css/missing-theme.css">
+
+  <style>
+    :root {
+      --red: #b5122b;
+      --dark: #171923;
+      --muted: #687080;
+      --light: #f5f6fa
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: #fff;
+      line-height: 1.6
+    }
+
+    header {
+      background: linear-gradient(115deg, #171923, #3a1b31);
+      color: white;
+      padding: 18px 6%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 4px 18px #0002
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto
+    }
+
+    .brand {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 1px
+    }
+
+    .brand span {
+      color: #ffb2bf
+    }
+
+    nav ul {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600
+    }
+
+    nav a:hover {
+      color: #ffb2bf
+    }
+
+    .hero {
+      min-height: 490px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: white;
+      padding: 65px 20px;
+      background: linear-gradient(#15152299, #151522bb), url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1600&q=80') center/cover
+    }
+
+    .hero-content {
+      max-width: 800px
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      color: #ffc0cb;
+      font-weight: bold;
+      font-size: 12px
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 76px);
+      line-height: 1.05;
+      margin: 14px 0
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #f2e9ec
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--red);
+      color: #fff;
+      padding: 13px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px
+    }
+
+    section {
+      padding: 65px 6%
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: auto
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 35px
+    }
+
+    .section-head h2 {
+      font-size: 32px;
+      margin: 0 0 8px
+    }
+
+    .section-head p {
+      color: var(--muted);
+      margin: 0
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 28px #18203312;
+      border: 1px solid #eceef2
+    }
+
+    .card img {
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+      display: block;
+      background: #e8eaf0
+    }
+
+    .card-body {
+      padding: 20px
+    }
+
+    .tag {
+      font-size: 11px;
+      color: var(--red);
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px
+    }
+
+    .card h3 {
+      margin: 7px 0;
+      font-size: 20px
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0
+    }
+
+    .about {
+      background: var(--light)
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center
+    }
+
+    .about img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 12px
+    }
+
+    .about h2 {
+      font-size: 32px;
+      line-height: 1.2
+    }
+
+    .about p {
+      color: var(--muted)
+    }
+
+    .schedule {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px
+    }
+
+    .slot {
+      padding: 20px;
+      border-left: 4px solid var(--red);
+      background: var(--light);
+      border-radius: 7px
+    }
+
+    .slot strong {
+      display: block;
+      font-size: 18px
+    }
+
+    .slot small {
+      color: var(--muted)
+    }
+
+    .media-box {
+      background: #171923;
+      color: white;
+      border-radius: 12px;
+      padding: 25px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px
+    }
+
+    .media-box p {
+      color: #d6d8df
+    }
+
+    .media-box audio,
+    .media-box video {
+      width: 100%;
+      margin-top: 10px
+    }
+
+    .testing {
+      background: #fff8e9;
+      border: 1px solid #f2d59b;
+      border-radius: 12px;
+      padding: 22px;
+      margin-top: 30px
+    }
+
+    .testing h3 {
+      margin-top: 0
+    }
+
+    .status {
+      display: inline-block;
+      background: #fff0f0;
+      color: #a20c24;
+      padding: 4px 9px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold
+    }
+
+    .optimization {
+      background: #f5f6fa
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px
+    }
+
+    .step {
+      background: white;
+      padding: 18px;
+      border-radius: 9px;
+      border: 1px solid #e6e8ee
+    }
+
+    .step b {
+      display: block;
+      margin-bottom: 5px
+    }
+
+    footer {
+      background: #171923;
+      color: #c9cbd2;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 13px
+    }
+
+    @media(max-width:800px) {
+      nav ul {
+        gap: 12px
+      }
+
+      .cards {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .about-grid,
+      .media-box {
+        grid-template-columns: 1fr
+      }
+
+      .schedule {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media(max-width:560px) {
+      header {
+        padding: 15px 5%
+      }
+
+      nav {
+        align-items: flex-start;
+        flex-direction: column
+      }
+
+      .brand {
+        font-size: 19px
+      }
+
+      nav ul {
+        width: 100%;
+        overflow-x: auto;
+        gap: 18px;
+        padding-bottom: 4px
+      }
+
+      nav a {
+        white-space: nowrap;
+        font-size: 13px
+      }
+
+      .hero {
+        min-height: 420px;
+        padding: 50px 18px
+      }
+
+      .hero p {
+        font-size: 15px
+      }
+
+      section {
+        padding: 48px 5%
+      }
+
+      .section-head h2 {
+        font-size: 27px
+      }
+
+      .cards,
+      .steps {
+        grid-template-columns: 1fr
+      }
+
+      .card img {
+        height: 190px
+      }
+
+      .about img {
+        height: 240px
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="brand">CHITKARA <span>FEST 2026</span></div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#testing">Testing</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Chitkara University presents</div>
+        <h1>THE CAMPUS<br>COMES ALIVE.</h1>
+        <p>Three days of music, creativity, technology and unforgettable memories.</p>
+        <a class="btn" href="#events">Explore the Events</a>
+      </div>
+    </section>
+
+    <section id="events">
+      <div class="container">
+        <div class="section-head">
+          <h2>What's Happening?</h2>
+          <p>Discover experiences made for every kind of creator.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=700&q=75"
+              alt="Crowd enjoying a live music concert">
+            <div class="card-body"><span class="tag">Music</span>
+              <h3>Battle of Bands</h3>
+              <p>Feel the energy as college bands compete for the spotlight.</p>
+            </div>
+          </article>
+          <article class="card">
+            <!-- INTENTIONAL TEST ISSUE: invalid image URL creates a failed image request in Network. -->
+            <img src="images/robotics-showcase-missing.jpg" alt="Robotics exhibition image unavailable">
+            <div class="card-body"><span class="tag">Technology</span>
+              <h3>FutureTech Expo</h3>
+              <p>Explore robotics, student innovations and interactive technology.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=700&q=75"
+              alt="Audience at a stage performance">
+            <div class="card-body"><span class="tag">Culture</span>
+              <h3>Stage & Spotlight</h3>
+              <p>Dance, theatre and performances from across the campus.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900&q=80"
+          alt="College event audience and stage">
+        <div><span class="tag">About the festival</span>
+          <h2>More than an event.<br>It's a campus experience.</h2>
+          <p>Chitkara Fest brings students together to celebrate talent, teamwork and new ideas. Join workshops,
+            competitions, performances and meet people who share your interests.</p><a class="btn" href="#schedule">View
+            Schedule</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <div class="container">
+        <div class="section-head">
+          <h2>Event Schedule</h2>
+          <p>Plan your three days at the festival.</p>
+        </div>
+        <div class="schedule">
+          <div class="slot"><small>DAY 01 · 10:00 AM</small><strong>Opening Ceremony</strong><span>Central
+              Auditorium</span></div>
+          <div class="slot"><small>DAY 02 · 11:30 AM</small><strong>FutureTech Expo</strong><span>Innovation
+              Block</span></div>
+          <div class="slot"><small>DAY 03 · 6:00 PM</small><strong>Live Music Night</strong><span>Main Ground</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Festival Media</h2>
+          <p>Audio and video resources for media compatibility testing.</p>
+        </div>
+        <div class="media-box">
+          <div>
+            <h3>Festival Audio</h3>
+            <p>Test audio controls and media loading.</p>
+            <!-- INTENTIONAL TEST ISSUE: missing audio file creates a failed media request. -->
+            <audio controls preload="none">
+              <source src="media/festival-theme-missing.mp3" type="audio/mpeg">Your browser does not support audio.
+            </audio>
+          </div>
+          <div>
+            <h3>Event Highlights</h3>
+            <p>Test video controls and responsive media sizing.</p>
+            <!-- INTENTIONAL TEST ISSUE: missing video file creates a failed media request. -->
+            <video controls preload="none" poster="images/video-poster-missing.jpg">
+              <source src="media/event-highlights-missing.mp4" type="video/mp4">Your browser does not support video.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testing">
+      <div class="container">
+        <div class="section-head">
+          <h2>Browser Testing Lab</h2>
+          <p>Intentional test cases for your practical demonstration.</p>
+        </div>
+        <div class="testing">
+          <h3>Issues to inspect <span class="status">TEST MODE: ON</span></h3>
+          <ul>
+            <li><b>CSS:</b> missing-theme.css should return 404 in the Network panel.</li>
+            <li><b>Images:</b> one event image and the video poster are intentionally missing.</li>
+            <li><b>Media:</b> audio and video source files are intentionally missing.</li>
+            <li><b>JavaScript:</b> the Console will display a deliberate error and compatibility warnings.</li>
+            <li><b>Responsive layout:</b> inspect at 1440px, 768px and 375px widths.</li>
+          </ul>
+          <p><b>Tip:</b> Open Developer Tools → Network, enable “Disable cache”, select “All”, then reload the page.
+            Filter by “CSS”, “Img” or “Media” to capture the failed requests.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="optimization">
+      <div class="container">
+        <div class="section-head">
+          <h2>Performance Optimization Plan</h2>
+          <p>Recommended fixes after capturing the test results.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><b>01 · Optimize images</b><span>Convert large images to WebP/AVIF, resize them to display
+              dimensions and use lazy loading below the fold.</span></div>
+          <div class="step"><b>02 · Fix CSS delivery</b><span>Remove missing stylesheets, minify CSS and combine small
+              files where appropriate.</span></div>
+          <div class="step"><b>03 · Optimize media</b><span>Use compressed MP4/WebM video, efficient audio formats and
+              preload="none" for non-critical media.</span></div>
+          <div class="step"><b>04 · Improve responsiveness</b><span>Use flexible grids, responsive images, viewport
+              testing and consistent browser support.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>CHITKARA FEST 2026 · Browser Compatibility & Performance Testing Demonstration</footer>
+
+  <script>
+    console.info("CHITKARA FEST: browser testing demo loaded.");
+    console.warn("TEST WARNING: image optimization audit — some images are not lazy-loaded.");
+    console.warn("TEST WARNING: verify responsive media sizing in Safari and Firefox.");
+
+    // INTENTIONAL TEST ISSUE: deliberate JavaScript error for a Console screenshot.
+    console.error("DEMO ERROR: Failed to initialize optional event analytics (simulated).");
+    try {
+      // Intentional undefined-function call produces a real uncaught TypeError.
+      window.collegeAnalytics.trackPageView();
+    } catch (error) {
+      console.error("DEMO ERROR: " + error.name + ": " + error.message);
+    }
+
+    // Report the viewport width to help document responsive testing.
+    console.log("Viewport width:", window.innerWidth, "px");
+    window.addEventListener("resize", () => {
+      console.log("Responsive test — viewport width:", window.innerWidth, "px");
+    });
+  </script>
+</body>
+
+</html>
